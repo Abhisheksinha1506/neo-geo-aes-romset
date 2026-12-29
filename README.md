@@ -2,6 +2,9 @@
 
 A comprehensive collection of Neo-Geo Advanced Entertainment System (AES) ROMs for use with compatible emulators.
 
+
+![neo-geo-aes-romset Architecture](docs/architecture.svg)
+
 ## ⚠️ Legal Disclaimer
 
 **IMPORTANT:** This ROM collection is provided for archival and educational purposes only. 
