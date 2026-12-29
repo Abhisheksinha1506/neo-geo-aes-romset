@@ -2,8 +2,29 @@
 
 A comprehensive collection of Neo-Geo Advanced Entertainment System (AES) ROMs for use with compatible emulators.
 
-
 ![neo-geo-aes-romset Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Source)"]
+        UI["Root Entry"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["garou, samsho3, tpgolf"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## ⚠️ Legal Disclaimer
 
